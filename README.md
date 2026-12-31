@@ -96,7 +96,7 @@ Strength increases roughly with size. These are results of matches between the v
 
 ## How we tested
 
-Each engine ran 280 test positions and 40 full games. All eight passed all 182 Par and Birdie tests, and Kanon+E also passed all 68 Eagle tests. An independent verifier checked every move again. It found no illegal moves and no moves after checkmate or stalemate.
+Each engine ran 304 test positions and 40 full games. All eight passed all 206 Par and Birdie tests, and Kanon+E also passed all 68 Eagle tests. An independent verifier checked every move again. It found no illegal moves and no moves after checkmate or stalemate.
 
 Testing cannot rule out every edge case. If you find an illegal move, open an issue with the position.
 
