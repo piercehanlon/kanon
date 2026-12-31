@@ -6,7 +6,7 @@ As far as we know, this is the smallest C chess engine that passes full move-leg
 
 Seven larger variants build on the same core. Each adds one feature in as few bytes as possible. Beating random play costs 8 bytes more than the smallest version, and keeping the board between moves costs 135.
 
-**[Kanon explained](https://piercehanlon.github.io/kanon/)** covers every engine section by section, with formatted code, pseudocode, and notes side by side. It also has an interactive test board. It is a single page without external files. Download the repository and open `index.html` in a browser.
+**[Kanon explained](https://piercehanlon.github.io/kanon/)** covers every engine section by section, with formatted code, pseudocode, and notes side by side. It also has an interactive test board. It is a single page without external files. Check out the link or download the repository and open `index.html` in a browser.
 
 ## The files
 
@@ -20,8 +20,8 @@ Every file is a complete engine. The number in its name is its size in bytes.
 | `kanon-b-629.c` | Kanon+B | 629 | Keeps the board between moves. Accepts moves instead of FEN. | Birdie |
 | `kanon-plus-128-640.c` | Kanon+128 | 640 | 3-ply material evaluation. Plays the highest-scoring move. | Birdie |
 | `kanon-plus-256-768.c` | Kanon+256 | 768 | 4-ply alpha-beta search, extended by recaptures on one square. | Birdie |
-| `kanon-e-807.c` | Kanon+E | 807 | Keeps the board and reports checkmate, stalemate, threefold repetition, and the 50-move rule. | Eagle |
 | `kanon-plus-512-1019.c` | Kanon+512 | 1,019 | 4 to 7 plies of iterative deepening with quiescence search. Strongest variant. | Birdie |
+| `kanon-e-807.c` | Kanon+E | 807 | Keeps the board and reports checkmate, stalemate, threefold repetition, and the 50-move rule. | Eagle |
 
 **Birdie** engines play every type of legal move and make no illegal moves. **Eagle** engines also detect and report the end of the game. The tier definitions and test suites come from [Chess Golf](https://www.chessgolf.org).
 
