@@ -6,7 +6,7 @@ As far as we know, this is the smallest C chess engine that passes full move-leg
 
 Seven larger variants build on the same core. Each adds one feature in as few bytes as possible. Beating random play costs 8 bytes more than the smallest version, and keeping the board between moves costs 135.
 
-**[Kanon explained](index.html)** covers every engine section by section, with formatted code, pseudocode, and notes side by side. It also has an interactive test board. It is a single page without external files. Download the repository and open `index.html` in a browser.
+**[Kanon explained](https://piercehanlon.github.io/kanon/)** covers every engine section by section, with formatted code, pseudocode, and notes side by side. It also has an interactive test board. It is a single page without external files. Download the repository and open `index.html` in a browser.
 
 ## The files
 
